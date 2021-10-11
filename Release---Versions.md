@@ -1,0 +1,3 @@
+The release scheduling will not be strict and will be adjusted according to the actual effort. The versioning will follow the `major.minor.bug-fix` convention. Until the first major release we will increment `minor` versions when at least one new locale is supported and `bug-fix` versions for bug fixes and code refactoring processes in general.
+
+The first publicly available library will be on version `1.0.0`.
