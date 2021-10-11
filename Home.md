@@ -6,3 +6,4 @@ At the time of writing there is no concrete solution to the problem of transform
 ## Useful links
 - [Supported Locales](https://github.com/fromScratchStudioGr/locale-to-number.js/wiki/Supported-Locales)
 - [Release - Version](https://github.com/fromScratchStudioGr/locale-to-number.js/wiki/Releases-and-Versions)
+- [Contributing](https://github.com/fromScratchStudioGr/locale-to-number.js/wiki/Contributing)
