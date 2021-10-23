@@ -19,18 +19,20 @@ locale-to-number.js
 │
 └───src
 │   │
-│   └───locale-en
-│       │   locale-en.js
-│       │   local-en.spec.js      
+│   └───core
+│       │   core.js
+│       │   core.spec.js      
 ```
-The actual module name must follow the `camelCase` convention. In the aforementioned example, the module must be named `localeEn`. For more details, check the `create-template-string.js` file.
+The actual module name must follow the `camelCase` convention. For more details, check the `create-template-string.js` file.
 
-Every module file must export only the basic function. All helper functions must stay *hidden* from the outside world. Every function in a module must be properly commented using the [JSDoc](https://jsdoc.app/) convention.
+Every function in a module must be properly commented using the [JSDoc](https://jsdoc.app/) convention.
 
 In the spec file, there must be an extensive and well-covered suite of test cases. The actual testing is done by the [Jest](https://github.com/facebook/jest) library. To run the unit-test, execute the following:
 ```bash
 npm run test
 ```
+
+**Note**: The `getNumber` module is special due to the fact that it needs to be tested thoroughly for each supported locale. Thus, only in this module the spec files are located in the `/specs` folder.
 
 ### <a id="dod"></a> Definition of Done
 One task is completed when:
