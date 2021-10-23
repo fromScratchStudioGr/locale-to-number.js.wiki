@@ -1,7 +1,7 @@
 # Contribution Guidelines
 
 ## Who can contribute?
-Anyone can contribute to the project. However, one must follow strictly the contribution guidelines.
+Anyone can contribute to the project. However, one must follow strictly the contribution guidelines and read through the [Project Structure](https://github.com/fromScratchStudioGr/locale-to-number.js/wiki/Project-Structure) page.
 
 ## Branching
 Regarding branching, the `main` branch will contain the latest released version publicly available via `npm`. The `integration` branch will contain the code that is actively being developed and tested. Each new locale, code refactoring or bug fix, will be handled in a separate branch. When the actual implementation is over and the needed unit tests are written, the developer can create a PR on the `integration` branch. Until the first major release the package will not be publicly available. Thus, the integration branch will not be used.
@@ -20,8 +20,8 @@ locale-to-number.js
 └───src
 │   │
 │   └───core
-│       │   core.js
-│       │   core.spec.js      
+│       └───core.js
+│       └───core.spec.js      
 ```
 The actual module name must follow the `camelCase` convention. For more details, check the `create-template-string.js` file.
 
