@@ -25,7 +25,7 @@ locale-to-number.js
 ```
 The actual module name must follow the `camelCase` convention. For more details, check the `create-template-string.js` file.
 
-Every function in a module must be properly commented using the [JSDoc](https://jsdoc.app/) convention.
+Every function in a module must be properly commented using the [JSDoc](https://jsdoc.app/) convention. The code must be properly formatted by following the rules stated in the `.prettierrc` file.
 
 In the spec file, there must be an extensive and well-covered suite of test cases. The actual testing is done by the [Jest](https://github.com/facebook/jest) library. To run the unit-test, execute the following:
 ```bash
@@ -48,4 +48,5 @@ A PR can be rejected if at least one of the following occurs:
 4) The requirements of the task are not met entirely.
 5) The unit-test coverage is insufficient.
 6) The code is not well-commented.
-7) The JSDoc convention is invalid or insufficient.
+7) The code is not properly formatted.
+8) The JSDoc convention is invalid or insufficient.
