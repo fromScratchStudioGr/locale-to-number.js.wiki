@@ -18,14 +18,14 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | el     | Greek      | -                  | 1.234.567,89   | 1234567.89              |:x:
 | el-GR  | Greek      | Greece             | 1.234.567,89   | 1234567.89              |:x:
 | en     | English    | -                  | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
-| en-AU  | English    | Australia          | 1,234,567.89   | 1234567.89              |:x:
-| en-CA  | English    | Canada             | 1,234,567.89   | 1234567.89              |:x:
-| en-GB  | English    | United Kingdom     | 1,234,567.89   | 1234567.89              |:x:
-| en-IE  | English    | Ireland            | 1,234,567.89   | 1234567.89              |:x:
-| en-IN  | English    | India              | 12,34,567.89   | 1234567.89              |:x:
-| en-NZ  | English    | New Zealand        | 1,234,567.89   | 1234567.89              |:x:
-| en-US  | English    | United States      | 1,234,567.89   | 1234567.89              |:x:
-| en-ZA  | English    | South Africa       | 1 234 567,89   | 1234567.89              |:x:
+| en-AU  | English    | Australia          | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
+| en-CA  | English    | Canada             | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
+| en-GB  | English    | United Kingdom     | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
+| en-IE  | English    | Ireland            | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
+| en-IN  | English    | India              | 12,34,567.89   | 1234567.89              |:heavy_check_mark:
+| en-NZ  | English    | New Zealand        | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
+| en-US  | English    | United States      | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
+| en-ZA  | English    | South Africa       | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | es     | Spanish    | -                  | 1.234.567,89   | 1234567.89              |:x:
 | es-AR  | Spanish    | Argentina          | 1.234.567,89   | 1234567.89              |:x:
 | es-CL  | Spanish    | Chile              | 1.234.567,89   | 1234567.89              |:x:
