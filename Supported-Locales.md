@@ -11,10 +11,10 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | cs-CZ  | Czech      | Czech Republic     | 1 234 567,89   | 1234567.89              |:x:
 | da     | Danish     | -                  | 1.234.567,89   | 1234567.89              |:x:
 | da-DK  | Danish     | Denmark            | 1.234.567,89   | 1234567.89              |:x:
-| de     | German     | -                  | 1.234.567,89   | 1234567.89              |:x:
-| de-AT  | German     | Austria            | 1 234 567,89   | 1234567.89              |:x:
-| de-CH  | German     | Switzerland        | 1'234'567.89   | 1234567.89              |:x:
-| de-DE  | German     | Germany            | 1.234.567,89   | 1234567.89              |:x:
+| de     | German     | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| de-AT  | German     | Austria            | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
+| de-CH  | German     | Switzerland        | 1'234'567.89   | 1234567.89              |:heavy_check_mark:
+| de-DE  | German     | Germany            | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | el     | Greek      | -                  | 1.234.567,89   | 1234567.89              |:x:
 | el-GR  | Greek      | Greece             | 1.234.567,89   | 1234567.89              |:x:
 | en     | English    | -                  | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
