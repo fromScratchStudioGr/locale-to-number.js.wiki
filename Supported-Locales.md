@@ -62,9 +62,9 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | no-NO  | Norwegian  | Norway             | 1 234 567,89   | 1234567.89              |:x:
 | pl     | Polish     | -                  | 1 234 567,89   | 1234567.89              |:x:
 | pl-PL  | Polish     | Poland             | 1 234 567,89   | 1234567.89              |:x:
-| pt     | Portugese  | -                  | 1.234.567,89   | 1234567.89              |:x:
-| pt-BR  | Portugese  | Brazil             | 1.234.567,89   | 1234567.89              |:x:
-| pt-PT  | Portugese  | Portugal           | 1 234 567,89   | 1234567.89              |:x:
+| pt     | Portugese  | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| pt-BR  | Portugese  | Brazil             | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| pt-PT  | Portugese  | Portugal           | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | ro     | Romanian   | -                  | 1.234.567,89   | 1234567.89              |:x:
 | ro-RO  | Romanian   | Romania            | 1.234.567,89   | 1234567.89              |:x:
 | ru     | Russian    | -                  | 1 234 567,89   | 1234567.89              |:x:
