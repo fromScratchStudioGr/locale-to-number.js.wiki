@@ -26,13 +26,13 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | en-NZ  | English    | New Zealand        | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
 | en-US  | English    | United States      | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
 | en-ZA  | English    | South Africa       | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
-| es     | Spanish    | -                  | 1.234.567,89   | 1234567.89              |:x:
-| es-AR  | Spanish    | Argentina          | 1.234.567,89   | 1234567.89              |:x:
-| es-CL  | Spanish    | Chile              | 1.234.567,89   | 1234567.89              |:x:
-| es-CO  | Spanish    | Columbia           | 1.234.567,89   | 1234567.89              |:x:
-| es-ES  | Spanish    | Spain              | 1.234.567,89   | 1234567.89              |:x:
-| es-MX  | Spanish    | Mexico             | 1,234,567.89   | 1234567.89              |:x:
-| es-US  | Spanish    | United States      | 1,234,567.89   | 1234567.89              |:x:
+| es     | Spanish    | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| es-AR  | Spanish    | Argentina          | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| es-CL  | Spanish    | Chile              | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| es-CO  | Spanish    | Columbia           | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| es-ES  | Spanish    | Spain              | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| es-MX  | Spanish    | Mexico             | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
+| es-US  | Spanish    | United States      | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
 | fi     | Finish     | -                  | 1 234 567,89   | 1234567.89              |:x:
 | fi-FI  | Finish     | Finland            | 1 234 567,89   | 1234567.89              |:x:
 | fr     | French     | -                  | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
