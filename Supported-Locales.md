@@ -55,9 +55,9 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | jp-JP  | Japanese   | Japan              | 1,234,567.89   | 1234567.89              |:x:
 | ko     | Korean     | -                  | 1,234,567.89   | 1234567.89              |:x:
 | ko-KR  | Korean     | Republic of Korea  | 1,234,567.89   | 1234567.89              |:x:
-| nl     | Dutch      | -                  | 1.234.567,89   | 1234567.89              |:x:
-| nl-BE  | Dutch      | Belgium            | 1.234.567,89   | 1234567.89              |:x:
-| nl-NL  | Dutch      | The Netherlands    | 1.234.567,89   | 1234567.89              |:x:
+| nl     | Dutch      | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| nl-BE  | Dutch      | Belgium            | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| nl-NL  | Dutch      | The Netherlands    | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | no     | Norwegian  | -                  | 1 234 567,89   | 1234567.89              |:x:
 | no-NO  | Norwegian  | Norway             | 1 234 567,89   | 1234567.89              |:x:
 | pl     | Polish     | -                  | 1 234 567,89   | 1234567.89              |:x:
