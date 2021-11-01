@@ -48,9 +48,9 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | hu-HU  | Hungarian  | Hungary            | 1 234 567,89   | 1234567.89              |:x:
 | id     | Indonesian | -                  | 1.234.567,89   | 1234567.89              |:x:
 | id-ID  | Indonesian | Indonesia          | 1.234.567,89   | 1234567.89              |:x:
-| it     | Italian    | -                  | 1.234.567,89   | 1234567.89              |:x:
-| it-CH  | Italian    | Switzerland        | 1'234'567.89   | 1234567.89              |:x:
-| it-IT  | Italian    | Italy              | 1.234.567,89   | 1234567.89              |:x:
+| it     | Italian    | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| it-CH  | Italian    | Switzerland        | 1'234'567.89   | 1234567.89              |:heavy_check_mark:
+| it-IT  | Italian    | Italy              | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | jp     | Japanese   | -                  | 1,234,567.89   | 1234567.89              |:x:
 | jp-JP  | Japanese   | Japan              | 1,234,567.89   | 1234567.89              |:x:
 | ko     | Korean     | -                  | 1,234,567.89   | 1234567.89              |:x:
