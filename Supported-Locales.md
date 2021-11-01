@@ -65,8 +65,8 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | pt     | Portugese  | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | pt-BR  | Portugese  | Brazil             | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | pt-PT  | Portugese  | Portugal           | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
-| ro     | Romanian   | -                  | 1.234.567,89   | 1234567.89              |:x:
-| ro-RO  | Romanian   | Romania            | 1.234.567,89   | 1234567.89              |:x:
+| ro     | Romanian   | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| ro-RO  | Romanian   | Romania            | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | ru     | Russian    | -                  | 1 234 567,89   | 1234567.89              |:x:
 | ru-RU  | Russian    | Russian Federation | 1 234 567,89   | 1234567.89              |:x:
 | sk     | Slovak     | -                  | 1 234 567,89   | 1234567.89              |:x:
