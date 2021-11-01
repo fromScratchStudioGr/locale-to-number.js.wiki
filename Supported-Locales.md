@@ -15,8 +15,8 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | de-AT  | German     | Austria            | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | de-CH  | German     | Switzerland        | 1'234'567.89   | 1234567.89              |:heavy_check_mark:
 | de-DE  | German     | Germany            | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
-| el     | Greek      | -                  | 1.234.567,89   | 1234567.89              |:x:
-| el-GR  | Greek      | Greece             | 1.234.567,89   | 1234567.89              |:x:
+| el     | Greek      | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| el-GR  | Greek      | Greece             | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | en     | English    | -                  | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
 | en-AU  | English    | Australia          | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
 | en-CA  | English    | Canada             | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
