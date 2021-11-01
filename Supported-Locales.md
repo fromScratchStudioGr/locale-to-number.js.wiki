@@ -78,8 +78,8 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | ta-LK  | Tamil      | Sri Lanka          | 12,34,567.89   | 1234567.89              |:heavy_check_mark:
 | th     | Thai       | -                  | 1,234,567.89   | 1234567.89              |:x:
 | th-TR  | Thai       | Thailand           | 1,234,567.89   | 1234567.89              |:x:
-| tr     | Turkish    | -                  | 1.234.567,89   | 1234567.89              |:x:
-| tr-TR  | Turkish    | Turkey             | 1.234.567,89   | 1234567.89              |:x:
+| tr     | Turkish    | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
+| tr-TR  | Turkish    | Turkey             | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | zh     | Chinese    | -                  | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
 | zh-CN  | Chinese    | China              | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
 | zh-HK  | Chinese    | Hong Kong          | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
