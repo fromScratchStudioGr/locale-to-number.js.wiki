@@ -60,8 +60,8 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | nl-NL  | Dutch      | The Netherlands    | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | no     | Norwegian  | -                  | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | no-NO  | Norwegian  | Norway             | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
-| pl     | Polish     | -                  | 1 234 567,89   | 1234567.89              |:x:
-| pl-PL  | Polish     | Poland             | 1 234 567,89   | 1234567.89              |:x:
+| pl     | Polish     | -                  | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
+| pl-PL  | Polish     | Poland             | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | pt     | Portugese  | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | pt-BR  | Portugese  | Brazil             | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | pt-PT  | Portugese  | Portugal           | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
