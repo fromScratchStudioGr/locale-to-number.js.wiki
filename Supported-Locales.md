@@ -33,8 +33,8 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | es-ES  | Spanish    | Spain              | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | es-MX  | Spanish    | Mexico             | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
 | es-US  | Spanish    | United States      | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
-| fi     | Finish     | -                  | 1 234 567,89   | 1234567.89              |:x:
-| fi-FI  | Finish     | Finland            | 1 234 567,89   | 1234567.89              |:x:
+| fi     | Finish     | -                  | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
+| fi-FI  | Finish     | Finland            | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | fr     | French     | -                  | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | fr-BE  | French     | Belgium            | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | fr-CA  | French     | Canada             | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
