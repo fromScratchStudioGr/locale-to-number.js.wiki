@@ -58,8 +58,8 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | nl     | Dutch      | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | nl-BE  | Dutch      | Belgium            | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | nl-NL  | Dutch      | The Netherlands    | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
-| no     | Norwegian  | -                  | 1 234 567,89   | 1234567.89              |:x:
-| no-NO  | Norwegian  | Norway             | 1 234 567,89   | 1234567.89              |:x:
+| no     | Norwegian  | -                  | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
+| no-NO  | Norwegian  | Norway             | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | pl     | Polish     | -                  | 1 234 567,89   | 1234567.89              |:x:
 | pl-PL  | Polish     | Poland             | 1 234 567,89   | 1234567.89              |:x:
 | pt     | Portugese  | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
