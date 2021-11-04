@@ -7,8 +7,8 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | bn     | Bangla     | -                  | ১২,৩৪,৫৬৭.৮৯   | 1234567.89              |:x:
 | bn-BD  | Bangla     | Bangladesh         | ১২,৩৪,৫৬৭.৮৯   | 1234567.89              |:x:
 | bn-IN  | Bangla     | India              | ১২,৩৪,৫৬৭.৮৯   | 1234567.89              |:x:
-| cs     | Czech      | -                  | 1 234 567,89   | 1234567.89              |:x:
-| cs-CZ  | Czech      | Czech Republic     | 1 234 567,89   | 1234567.89              |:x:
+| cs     | Czech      | -                  | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
+| cs-CZ  | Czech      | Czech Republic     | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | da     | Danish     | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | da-DK  | Danish     | Denmark            | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | de     | German     | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
