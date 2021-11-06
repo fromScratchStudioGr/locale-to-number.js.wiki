@@ -53,8 +53,8 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | it-IT  | Italian    | Italy              | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | jp     | Japanese   | -                  | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
 | jp-JP  | Japanese   | Japan              | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
-| ko     | Korean     | -                  | 1,234,567.89   | 1234567.89              |:x:
-| ko-KR  | Korean     | Republic of Korea  | 1,234,567.89   | 1234567.89              |:x:
+| ko     | Korean     | -                  | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
+| ko-KR  | Korean     | Republic of Korea  | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
 | nl     | Dutch      | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | nl-BE  | Dutch      | Belgium            | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | nl-NL  | Dutch      | The Netherlands    | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
