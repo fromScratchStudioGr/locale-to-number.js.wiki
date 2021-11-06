@@ -51,8 +51,8 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | it     | Italian    | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | it-CH  | Italian    | Switzerland        | 1'234'567.89   | 1234567.89              |:heavy_check_mark:
 | it-IT  | Italian    | Italy              | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
-| jp     | Japanese   | -                  | 1,234,567.89   | 1234567.89              |:x:
-| jp-JP  | Japanese   | Japan              | 1,234,567.89   | 1234567.89              |:x:
+| jp     | Japanese   | -                  | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
+| jp-JP  | Japanese   | Japan              | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
 | ko     | Korean     | -                  | 1,234,567.89   | 1234567.89              |:x:
 | ko-KR  | Korean     | Republic of Korea  | 1,234,567.89   | 1234567.89              |:x:
 | nl     | Dutch      | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
