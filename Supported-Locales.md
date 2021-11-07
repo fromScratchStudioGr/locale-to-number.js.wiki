@@ -2,7 +2,7 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 
 | Locale | Language   | Region             | String Example | Decimal Literal Example | Supported |
 |--------|------------|--------------------|----------------|-------------------------|-------------------------|
-| ar     | Arabic     | -                  | 1,234,567.89   | 1234567.89              | :x:
+| ar     | Arabic     | -                  | ١٬٢٣٤٬٥٦٧٫٨٩   | 1234567.89              | :x:
 | ar-SA  | Arabic     | Saudi Arabia       | ١٬٢٣٤٬٥٦٧٫٨٩   | 1234567.89              | :x:
 | bn     | Bangla     | -                  | ১২,৩৪,৫৬৭.৮৯   | 1234567.89              |:x:
 | bn-BD  | Bangla     | Bangladesh         | ১২,৩৪,৫৬৭.৮৯   | 1234567.89              |:x:
