@@ -71,8 +71,8 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | ru-RU  | Russian    | Russian Federation | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | sk     | Slovak     | -                  | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | sk-SK  | Slovak     | Slovakia           | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
-| sv     | Swedish    | -                  | 1 234 567,89   | 1234567.89              |:x:
-| sv-SE  | Swedish    | Sweden             | 1 234 567,89   | 1234567.89              |:x:
+| sv     | Swedish    | -                  | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
+| sv-SE  | Swedish    | Sweden             | 1 234 567,89   | 1234567.89              |:heavy_check_mark:
 | ta     | Tamil      | -                  | 12,34,567.89   | 1234567.89              |:heavy_check_mark:
 | ta-IN  | Tamil      | India              | 12,34,567.89   | 1234567.89              |:heavy_check_mark:
 | ta-LK  | Tamil      | Sri Lanka          | 12,34,567.89   | 1234567.89              |:heavy_check_mark:
