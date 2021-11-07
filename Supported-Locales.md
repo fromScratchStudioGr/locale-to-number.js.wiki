@@ -76,8 +76,8 @@ The [locale-to-number.js](https://github.com/fromScratchStudioGr/locale-to-numbe
 | ta     | Tamil      | -                  | 12,34,567.89   | 1234567.89              |:heavy_check_mark:
 | ta-IN  | Tamil      | India              | 12,34,567.89   | 1234567.89              |:heavy_check_mark:
 | ta-LK  | Tamil      | Sri Lanka          | 12,34,567.89   | 1234567.89              |:heavy_check_mark:
-| th     | Thai       | -                  | 1,234,567.89   | 1234567.89              |:x:
-| th-TR  | Thai       | Thailand           | 1,234,567.89   | 1234567.89              |:x:
+| th     | Thai       | -                  | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
+| th-TR  | Thai       | Thailand           | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
 | tr     | Turkish    | -                  | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | tr-TR  | Turkish    | Turkey             | 1.234.567,89   | 1234567.89              |:heavy_check_mark:
 | zh     | Chinese    | -                  | 1,234,567.89   | 1234567.89              |:heavy_check_mark:
